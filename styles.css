@@ -914,7 +914,7 @@ footer {
 /* Voto seleccionado */
 
 .vote-btn.active {
-    color: white;
+    color: rgb(255, 255, 255);
     border-color: var(--red);
     background: rgba(255, 48, 63, 0.12);
 }
