@@ -12,7 +12,9 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
+  
   <div class="site-shell">
 
     <header class="topbar">
@@ -69,7 +71,7 @@
         </div>
 <!-- PROYECTO 1 -->
         <div class="project-grid">
-          <article class="project-card">
+          <article class="project-card" data-project-id="proyecto-1">
             <a class="project-image" aria-label="Ver proyecto 1">
               <img src="Arma 1 - Remder 2.png" alt="Espada de Kirito">
             </a>
@@ -77,11 +79,20 @@
               <div>
                 <h3>[Espada de Kirito]</h3>
                 <p>Hecha en Blender ocupando UV, texturas y herramientas varias de Blender.</p>
+                <div class="vote-container">
+  <button class="vote-btn like-btn" data-vote="like">
+    👍 <span class="like-count">0</span>
+  </button>
+
+  <button class="vote-btn dislike-btn" data-vote="dislike">
+    👎 <span class="dislike-count">0</span>
+  </button>
+</div>
               </div>
             </div>
           </article>
 <!-- PROYECTO 2 -->
-          <article class="project-card">
+          <article class="project-card" data-project-id="proyecto-2">
             <a class="project-image" aria-label="Ver proyecto 2">
               <img src="gokurakugai.png" alt="Tatsuomi Ban de Gokurakugai">
             </a>
@@ -89,11 +100,20 @@
               <div>
                 <h3>[Tatsuomi Ban de Gokurakugai]</h3>
                 <p>Dibujo sencillo hecho con lápiz pasta de un personaje de manga.</p>
+                <div class="vote-container">
+  <button class="vote-btn like-btn" data-vote="like">
+    👍 <span class="like-count">0</span>
+  </button>
+
+  <button class="vote-btn dislike-btn" data-vote="dislike">
+    👎 <span class="dislike-count">0</span>
+  </button>
+</div>
               </div>
             </div>
           </article>
 <!-- PROYECTO 3 -->
-          <article class="project-card">
+          <article class="project-card" data-project-id="proyecto-3">
             <a class="project-image"aria-label="Ver proyecto 3">
             <video autoplay muted loop playsinline>
              <source src="puzzle3.mp4" type="video/mp4">
@@ -105,11 +125,20 @@
               <div>
                 <h3>[Puzzle en Unity]</h3>
                 <p>Proyecto de mini juego de abrir puerta ocupando un puzzle interactivo para abrir una puerta</p>
+                <div class="vote-container">
+  <button class="vote-btn like-btn" data-vote="like">
+    👍 <span class="like-count">0</span>
+  </button>
+
+  <button class="vote-btn dislike-btn" data-vote="dislike">
+    👎 <span class="dislike-count">0</span>
+  </button>
+</div>
               </div>
             </div>
           </article>
 <!-- PROYECTO 4 -->
-          <article class="project-card">
+          <article class="project-card" data-project-id="proyecto-4">
             <a class="project-image" aria-label="Ver proyecto 4">
               <img src="Arma 2 - Remder 2.png" alt="Arma 2 - Remder 2.png">
             </a>
@@ -117,11 +146,20 @@
               <div>
                 <h3>[Pistola]</h3>
                 <p>Hecha en Blender ocupando UV, texturas y herramientas varias de Blender.</p>
+                <div class="vote-container">
+  <button class="vote-btn like-btn" data-vote="like">
+    👍 <span class="like-count">0</span>
+  </button>
+
+  <button class="vote-btn dislike-btn" data-vote="dislike">
+    👎 <span class="dislike-count">0</span>
+  </button>
+</div>
               </div>
             </div>
           </article>
 <!-- PROYECTO 5 -->
-          <article class="project-card">
+          <article class="project-card" data-project-id="proyecto-5">
             <a class="project-image" aria-label="Ver proyecto 5">
               <img src="Inventario.png" alt="Inventario.png">
             </a>
@@ -129,6 +167,15 @@
               <div>
                 <h3>[Inventario Unity]</h3>
                 <p>Intentando de replicar el inventario de Minecraft de guardado y botar objetos.</p>
+                <div class="vote-container">
+  <button class="vote-btn like-btn" data-vote="like">
+    👍 <span class="like-count">0</span>
+  </button>
+
+  <button class="vote-btn dislike-btn" data-vote="dislike">
+    👎 <span class="dislike-count">0</span>
+  </button>
+</div>
               </div>
             </div>
           </article>          
@@ -233,5 +280,7 @@
             </div>
         </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
 </body>
 </html>

@@ -865,3 +865,79 @@ footer {
         width: min(310px, 80%);
     }
 }
+/* =====================================
+   SISTEMA DE LIKE / DISLIKE
+   ===================================== */
+
+.vote-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+}
+
+.vote-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 13px;
+
+    background: var(--bg-secondary);
+    color: var(--muted);
+
+    border: 1px solid var(--border);
+    border-radius: 7px;
+
+    font-family: var(--font-main);
+    font-size: 13px;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.vote-btn:hover {
+    transform: translateY(-2px);
+    border-color: var(--red);
+    color: var(--text);
+}
+
+.like-btn:hover {
+    box-shadow: 0 0 15px rgba(255, 48, 63, 0.15);
+}
+
+.dislike-btn:hover {
+    box-shadow: 0 0 15px rgba(255, 48, 63, 0.15);
+}
+
+/* Voto seleccionado */
+
+.vote-btn.active {
+    color: white;
+    border-color: var(--red);
+    background: rgba(255, 48, 63, 0.12);
+}
+
+.vote-btn.active.like-btn {
+    color: #ffffff;
+}
+
+.vote-btn.active.dislike-btn {
+    color: #ffffff;
+}
+
+/* Número de votos */
+
+.vote-btn span {
+    font-family: var(--font-code);
+    font-size: 12px;
+    min-width: 10px;
+}
+
+/* Estado mientras carga */
+
+.vote-btn.loading {
+    opacity: 0.5;
+    pointer-events: none;
+}
